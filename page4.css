@@ -1,0 +1,340 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    list-style: none;
+    text-decoration: none;
+} */
+
+/* MARK:
+    Specificity
+*/
+
+body {
+    height: 200vh;
+}
+
+h1 {
+    color: red;
+}
+
+h1 {
+    color: green;
+}
+
+/* .heading {
+    color: blue;
+} */
+
+/* h1#heading {
+    color: purple;
+} */
+
+/* #heading {
+    color: green;
+} */
+
+/* h1.heading {
+    color: yellow;
+} */
+
+/* 1. universal selector 
+* {}
+
+*/
+
+/* 2. type selector
+p {
+    color: red;
+} 
+
+h1 {
+    color: red;
+}
+
+*/
+
+/* 3. class selector
+.heading {
+    color: blue;
+} 
+
+*/
+
+/* 4. id selector 
+#heading {
+    color: green;
+} 
+
+*/
+
+/* 5. Inline selector 
+
+*/
+
+
+/* global-value ====> 0 */
+/* type ===> 1 */
+/* class ===> 10 */
+/* id =====> 100 */
+/* inline style ===> 1000 */
+
+h1 {
+    color: red;
+}
+
+.heading {
+    color: blue;
+}
+
+#heading {
+    color: yellow;
+}
+
+/* h1,
+h2 {
+    color: red;
+    line-height: 1.1;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+
+h1.prac {
+    color: green;
+}
+
+h1.pract {
+    color: yellow;
+}
+
+.dec {
+    background-color: red;
+
+    width: 100vw;
+    height: 0.02rem;
+    border-radius: 2px;
+} */
+
+/* 
+MARK: layout
+*/
+
+/* 1. flex ===> really good day */
+/* 2. grid ====>  really bad day */
+
+/* horizontally */
+/* vertically */
+
+.flex_box {
+    background-color: black;
+
+    width: 95vw;
+    height: 700px;
+
+    border-radius: 2rem;
+
+    padding: 1rem;
+
+    display: flex;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+    gap: 2rem;
+    align-items: flex-start;
+    /* flex-wrap: wrap;
+
+    align-content: flex-start; */
+    /* justify-content: center; */
+
+
+}
+
+/* flexbox froggy */
+/* float */
+/* position */
+
+div.flex_box>div {
+    background-color: red;
+
+    width: 200px;
+    height: 200px;
+
+    /* border-radius: 100%; */
+
+    display: flex;
+    /* flex-direction: column; */
+    align-items: flex-end;
+    /* justify-content: center; */
+
+
+}
+
+/* .box1 {
+    width: 100px;
+    height: 100px;
+}
+
+.box2 {
+    width: 120px;
+    height: 120px;
+}
+
+.box3 {
+    width: 150px;
+    height: 150px;
+}
+
+.box4 {
+    width: 170px;
+    height: 170px;
+} */
+
+/* 
+.box4 {
+    order: ;
+} */
+
+.box1 {
+    flex-grow: 1;
+}
+
+.box2 {
+    flex-grow: 1;
+}
+
+.new_box {
+    background-color: blue;
+    width: 500px;
+    height: 500px;
+
+    /* display: ; */
+
+    visibility: hidden;
+}
+
+/* p {
+    display: none;
+
+    visibility: hidden;
+} */
+
+/* MARK:
+fixed,
+relative,
+absolute,
+sticky
+*/
+
+/* .grid_grad_parent {
+    width: 200px;
+} */
+
+
+
+.grid_parent {
+    margin-top: 2rem;
+
+    width: 100%;
+    height: 700px;
+
+    background-color: black;
+
+    display: grid;
+
+    grid-gap: ;
+
+    /* grid-template-columns: repeat(3, 1fr); */
+
+    grid-template-columns: repeat(4, 250px);
+    grid-template-rows: 150px 150px 150px 150px;
+}
+
+/* 4fr ===> 100% */
+/* 2 =====> 50% */
+
+.grid_parent>div {
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+
+    /* display: grid; */
+}
+
+/* MARK: 
+Position
+*/
+
+.position {
+    width: 100%;
+    height: 500px;
+
+    padding: 0.75rem;
+
+    display: flex;
+    gap: 1rem;
+
+    position: relative;
+
+    margin-top: 2rem;
+
+    background-color: black;
+
+}
+
+.position>div {
+    width: 120px;
+    height: 120px;
+
+}
+
+.position_child1,
+/* .position_child2, */
+.position_child3 {
+    background-color: #fff;
+}
+
+.position_child3 {
+    position: absolute;
+
+    top: 200px;
+    left: 500px;
+}
+
+.position_child4 {
+    position: fixed;
+
+    background-color: blue;
+
+    top: 100px;
+    right: 100px;
+}
+
+.another_div {
+    width: 100%;
+    height: 1000px;
+
+    margin-top: 20rem;
+
+    background-color: red;
+}
+
+.position_child2 {
+    position: sticky;
+    top: 80px;
+    right: 10px;
+    background-color: green;
+    z-index: 1;
+}
+
+/* MARK:
+grid
+*/
+
+/* 4fr ===> 100% */

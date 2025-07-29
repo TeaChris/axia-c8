@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+img {
+  object-fit: cover;
+}
+
+/* your font face goes to the body */
+
+/* body {
+  font-family: ;
+} */

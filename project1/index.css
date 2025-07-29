@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    list-style: none;
+    overflow-x: hidden;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+/* root styles */
+
+:root {
+    --para-big: #383A47;
+    --color-black: #1B1C20;
+    --primary-color: #FD6003;
+    --background-color: #f0f0f0;
+
+
+    --text-color: #333;
+    --secondary-color: #4caf50;
+
+    --container-width-lg: 88%;
+    --container-width-md: 92%;
+
+    --transition: all 0.3s ease-in-out;
+    --border-radius: 0.5rem;
+}
+
+
+body {
+    width: 100%;
+    height: 100vh;
+
+    font-size: 3rem;
+    line-height: 1.1;
+    font-family: "Montserrat", sans-serif;
+
+    color: var(--color-black);
+
+    background-color: var(--background-color);
+}
+
+/* MARK:
+GENERAL STYLES
+*/
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--color-black);
+}
+
+h1.header {
+    font-weight: 800;
+    font-size: 3.125rem;
+    color: var(--color-black);
+}
+
+p.big {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--para-big);
+}
+
+img {
+    display: block;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 1.2rem;
+
+    font-size: 1rem;
+    font-weight: 400;
+
+    color: #fff;
+    background-color: var(--primary-color);
+
+    border: none;
+    border-radius: var(--border-radius);
+
+    cursor: pointer;
+
+    text-align: center;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background-color: #b54300;
+}
+
+/* .btn:hover {
+    background-color: var(--secondary-color);
+} */
+.container {
+    width: var(--container-width-lg);
+    margin: 0 auto;
+    max-width: 2160px;
+}
+
+/* MARK:
+HEADER STYLES
+*/
+
+/* ========= NAVIGATION BAR */
+header {
+    width: 100vw;
+    height: 875px;
+    display: flex;
+    flex-direction: column;
+    gap: 8rem;
+}
+
+nav {
+    width: 100vw;
+    height: 8%;
+    display: grid;
+    place-items: center;
+
+    overflow-y: hidden;
+}
+
+.nav_container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow-y: hidden;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.x_logo {
+    color: #622502;
+}
+
+.nav_links {
+    display: flex;
+    gap: 2.2rem;
+}
+
+.nav_links li a {
+    font-size: 1rem;
+    font-weight: 700;
+
+    color: var(--color-black);
+    transition: var(--transition);
+}
+
+.nav_links li a:hover {
+    color: var(--primary-color);
+}
+
+.login_signup {
+    display: flex;
+    gap: 2rem;
+}
+
+.login {
+    font-size: 1rem;
+    font-weight: 700;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    color: var(--color-black);
+    transition: var(--transition);
+}
+
+.login:hover {
+    color: var(--primary-color);
+}
+
+.header_section {
+    width: 100%;
+    height: fit-content;
+}
+
+.header_container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.header_container {
+    grid-template-columns: 1fr;
+}
+
+.left_header {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.left_header>button {
+    width: 220px;
+}
+
+.happy_customers {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.happy_customers>span {
+    width: 0.15rem;
+    height: 30px;
+    background-color: var(--color-black);
+    border-radius: 0.5rem;
+}
+
+.happy_customers .left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.left .images {
+    display: flex;
+}
+
+.left .images img {
+    width: 60.52px;
+    height: 60.52px;
+    border-radius: 50%;
+}
+
+.left .images img:nth-child(2) {
+    margin-left: -20px;
+    z-index: -10;
+}
+
+.left .images img:nth-child(3) {
+    margin-left: -20px;
+    z-index: -20;
+}
+
+.left_text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.left_text>h3 {
+    font-size: 30px;
+}
+
+.left_text>p {
+    font-size: 1rem;
+}
+
+.right {
+    height: fit-content;
+    /* padding-left: 2rem;
+    border-left: 5px solid var(--color-black); */
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.right>h3 {
+    font-size: 30px;
+}
+
+.right .stars_rating {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.right .stars_rating .star {
+    display: flex;
+    gap: 0.23rem;
+    align-items: center;
+}
+
+.right .stars_rating>p {
+    font-size: 1rem;
+}

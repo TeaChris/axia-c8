@@ -1,0 +1,23 @@
+.toggle {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.toggle__button {
+    width: fit-content;
+    height: fit-content;
+    padding: 4px 14px;
+    border-radius: 10px;
+
+    font-size: 2rem;
+
+    color: aliceblue;
+    background-color: #000;
+}
+
+.toggle__output {
+    font-size: 2rem;
+    color: #000;
+    font-weight: 600;
+}
